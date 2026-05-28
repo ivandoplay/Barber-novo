@@ -1,0 +1,6 @@
+{
+  "name": "Barbearia Vieira",
+  "description": "Premium Mobile-First Booking and Management System for Barbearia Vieira - Featuring rich customer journeys, full administration dashboard, financial controls, and interactive barber classic layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
